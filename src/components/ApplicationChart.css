@@ -1,0 +1,19 @@
+.application-chart {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 2px;
+  padding: 0.75rem 1rem;
+}
+
+.application-chart__title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--display-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.application-chart__container {
+  height: 140px;
+}

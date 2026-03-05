@@ -1,0 +1,68 @@
+.event-log {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 2px;
+  padding: 0.75rem 1rem;
+}
+
+.event-log__title {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--display-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.event-log__empty {
+  font-size: 0.75rem;
+  color: var(--display-muted);
+  text-align: center;
+  padding: 0.5rem;
+}
+
+.event-log__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.event-log__item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.3rem 0;
+  font-size: 0.7rem;
+  border-bottom: 1px solid var(--screen-bg);
+}
+
+.event-log__item:last-child {
+  border-bottom: none;
+}
+
+.event-log__time {
+  flex-shrink: 0;
+  color: var(--display-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.event-log__msg {
+  color: var(--display-label);
+}
+
+.event-log__item--start .event-log__msg {
+  color: var(--success-bright);
+}
+
+.event-log__item--stop .event-log__msg {
+  color: var(--display-label);
+}
+
+.event-log__item--warning .event-log__msg {
+  color: var(--warning);
+}
+
+.event-log__item--error .event-log__msg {
+  color: var(--error);
+}

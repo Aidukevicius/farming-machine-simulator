@@ -1,0 +1,46 @@
+.section-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.section-control__label {
+  font-size: 0.65rem;
+  color: var(--display-label);
+  text-transform: uppercase;
+}
+
+.section-control__boom {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.section-control__btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--panel-border);
+  background: var(--btn-bg);
+  color: var(--display-label);
+  font-size: 0.7rem;
+  font-weight: 600;
+  font-family: inherit;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.section-control__btn:hover {
+  color: #ffffff;
+}
+
+.section-control__btn.active {
+  background: var(--display-accent);
+  color: #080a08;
+  border-color: var(--display-accent);
+}
+
+.section-control__count {
+  font-size: 0.65rem;
+  color: var(--display-muted);
+  margin-left: 0.25rem;
+}

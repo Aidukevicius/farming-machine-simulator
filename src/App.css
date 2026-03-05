@@ -1,0 +1,184 @@
+/* Tractor display - physical cab screen aesthetic */
+.app {
+  min-height: 100vh;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #080908;
+}
+
+/* Bezel - simulates plastic housing of in-cab display */
+.app__bezel {
+  width: 100%;
+  max-width: 900px;
+  max-height: 95vh;
+  background: var(--screen-bg);
+  border: 3px solid #1a1c1a;
+  border-radius: 4px;
+  box-shadow:
+    inset 0 0 0 1px #0a0c0a,
+    0 4px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.app--loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 1rem;
+  color: var(--display-label);
+}
+
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--panel-border);
+  border-top-color: var(--display-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Compact header - like display title bar */
+.app__header {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--panel-border);
+  background: var(--panel-bg);
+}
+
+.app__header-content {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.app__tabs {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0 1rem 0.5rem;
+}
+
+.app__tab {
+  padding: 0.3rem 0.75rem;
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  color: var(--display-label);
+  font-size: 0.7rem;
+  font-family: inherit;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.app__tab:hover {
+  color: #ffffff;
+}
+
+.app__tab.active {
+  background: var(--panel-border);
+  color: #ffffff;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.app__subtitle {
+  margin: 0;
+  font-size: 0.7rem;
+  color: var(--display-label);
+  font-weight: 400;
+}
+
+.app__main {
+  flex: 1;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 0;
+  overflow: auto;
+}
+
+.app__grid {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  grid-template-rows: auto auto;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.app__status-wrapper {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.app__controls-wrapper {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.app__warnings-wrapper {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.app__chart-wrapper {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.app__log-screen {
+  padding: 1rem;
+}
+
+@media (max-width: 900px) {
+  .app__grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .app__status-wrapper,
+  .app__controls-wrapper,
+  .app__warnings-wrapper,
+  .app__chart-wrapper {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+.app__footer {
+  padding: 0.5rem 1rem;
+  border-top: 1px solid var(--panel-border);
+  text-align: center;
+}
+
+.app__reset {
+  background: transparent;
+  border: 1px solid var(--panel-border);
+  color: var(--display-label);
+  padding: 0.35rem 0.75rem;
+  border-radius: 2px;
+  font-size: 0.7rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color 0.2s;
+}
+
+.app__reset:hover {
+  color: #ffffff;
+}

@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Share+Tech:wght@400&display=swap');
+
+/* Industrial tractor / cab display theme */
+:root {
+  /* Dark industrial palette */
+  --screen-bg: #0d0f0d;
+  --panel-bg: #141714;
+  --panel-border: #252a25;
+  --panel-hover: #1a1e1a;
+
+  /* Display colors - high contrast, nothing blends with background */
+  --display-primary: #ffffff;
+  --display-accent: #9eff6b;
+  --display-dim: #8a9585;
+  --display-amber: #ffb347;
+  --display-muted: #b5bdb2;
+  --display-label: #a8b0a5;
+
+  /* Semantic */
+  --success: #9eff6b;
+  --success-bright: #b8ff90;
+  --warning: #ffb347;
+  --error: #ff6b6b;
+
+  /* Buttons */
+  --btn-bg: #1e221e;
+  --btn-border: #2d322d;
+  --btn-active: #252a25;
+  --btn-text: #ffffff;
+
+  font-family: 'JetBrains Mono', 'Share Tech', monospace;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--display-label);
+  background-color: var(--screen-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}

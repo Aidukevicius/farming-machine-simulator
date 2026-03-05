@@ -1,0 +1,178 @@
+.status-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 2px;
+  padding: 0.75rem 1rem;
+}
+
+.status-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.status-panel__title {
+  margin: 0;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--display-label);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.status-panel__connection {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.65rem;
+  color: var(--display-label);
+  font-weight: 500;
+}
+
+.status-panel__connection.active {
+  color: var(--success-bright);
+}
+
+.status-panel__connection-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--display-muted);
+}
+
+.status-panel__connection.active .status-panel__connection-dot {
+  background: var(--success);
+  box-shadow: 0 0 6px var(--success);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.status-panel__gauges {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .status-panel__gauges {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .status-panel__gauges {
+    grid-template-columns: 1fr;
+  }
+}
+
+.status-panel__target-actual {
+  display: grid;
+  grid-template-columns: auto 1fr auto 1fr;
+  gap: 0.5rem 1rem;
+  padding: 0.4rem 0.5rem;
+  background: #080a08;
+  border: 1px solid var(--panel-border);
+  border-radius: 2px;
+  margin-bottom: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.status-panel__ta-label {
+  color: var(--display-muted);
+}
+
+.status-panel__ta-value {
+  color: #ffffff;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-panel__readouts {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: #080a08;
+  border: 1px solid var(--panel-border);
+  border-radius: 2px;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 700px) {
+  .status-panel__readouts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .status-panel__target-actual {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.status-panel__readout {
+  text-align: center;
+}
+
+.status-panel__readout-value {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-panel__readout-label {
+  font-size: 0.6rem;
+  color: var(--display-label);
+  font-weight: 500;
+}
+
+.status-panel__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--panel-border);
+}
+
+.status-panel__gps {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.65rem;
+  font-weight: 500;
+}
+
+.status-panel__gps.connected {
+  color: var(--success-bright);
+}
+
+.status-panel__gps.disconnected {
+  color: var(--error);
+}
+
+.status-panel__gps-indicator {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.status-panel__gps.connected .status-panel__gps-indicator {
+  background: var(--success-bright);
+}
+
+.status-panel__gps.disconnected .status-panel__gps-indicator {
+  background: var(--error);
+}
+
+.status-panel__swath {
+  font-size: 0.65rem;
+  color: var(--display-label);
+}

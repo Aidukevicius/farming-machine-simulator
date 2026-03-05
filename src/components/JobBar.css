@@ -1,0 +1,96 @@
+.job-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background: #080a08;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.job-bar__clock {
+  flex-shrink: 0;
+}
+
+.job-bar__time {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.job-bar__machine-type {
+  flex-shrink: 0;
+}
+
+.job-bar__product {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.job-bar__select {
+  background: var(--btn-bg);
+  border: 1px solid var(--panel-border);
+  color: #ffffff;
+  padding: 0.3rem 0.5rem;
+  font-size: 0.7rem;
+  font-family: inherit;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.job-bar__select:focus {
+  outline: none;
+  border-color: var(--display-accent);
+}
+
+.job-bar__job {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.job-bar__field {
+  color: var(--display-label);
+  font-size: 0.75rem;
+  cursor: pointer;
+  padding: 0.2rem;
+}
+
+.job-bar__field:hover {
+  color: #ffffff;
+}
+
+.job-bar__separator {
+  color: var(--display-muted);
+  font-size: 0.7rem;
+}
+
+.job-bar__job-name {
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.2rem;
+}
+
+.job-bar__job-name:hover {
+  color: var(--display-accent);
+}
+
+.job-bar__input {
+  background: var(--btn-bg);
+  border: 1px solid var(--panel-border);
+  color: #ffffff;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.75rem;
+  font-family: inherit;
+  border-radius: 2px;
+  min-width: 100px;
+}
+
+.job-bar__input:focus {
+  outline: none;
+  border-color: var(--display-accent);
+}
